@@ -1,0 +1,64 @@
+configuration {
+	modi: "drun";
+	show-icons: true;
+	terminal: "ghossty";
+	drun-display-format: "{name}";
+	display-drun: "Apps";
+}
+
+* {
+	background: #11111b;
+	foreground: #cdd6f4;
+	selected: #89b4fa;
+	active: #cba6f7;
+	urgent: #f38ba8;
+}
+
+window {
+	width: 40%;
+	border: 2px;
+	border-color: #89b4fa;
+	border-radius: 12px;
+	background-color: @background;
+}
+
+mainbox {
+	padding: 12px;
+}
+
+inputbar {
+	padding: 10px;
+	children: [entry];
+}
+
+entry {
+	placeholder: "Search Applications ...";
+	text-color: @foreground;
+}
+
+listview {
+	lines: 8;
+	spacing: 6px;
+}
+
+element {
+	padding: 8px;
+	border-radius: 8px;
+}
+
+element normal.normal,
+element alternate.normal {
+	background-color: #1e1e2e;
+	text-color: #cdd6f4;
+}
+
+element selected.normal {
+	background-color: #89b4fa;
+	text-color: #11111b;
+}
+
+element-text,
+element-icon {
+	background-color: inherit;
+	text-color: inherit;
+}
